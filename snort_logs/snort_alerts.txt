@@ -1,0 +1,48 @@
+[**] [1:1917:6] SCAN UPnP service discover attempt [**]
+[Classification: Detection of a Network Scan] [Priority: 3] 
+01/30-03:12:23.950568 172.22.224.1:51899 -> 239.255.255.250:1900
+UDP TTL:1 TOS:0x0 ID:25306 IpLen:20 DgmLen:198
+Len: 170
+
+[**] [1:1917:6] SCAN UPnP service discover attempt [**]
+[Classification: Detection of a Network Scan] [Priority: 3] 
+01/30-03:12:24.960557 172.22.224.1:51899 -> 239.255.255.250:1900
+UDP TTL:1 TOS:0x0 ID:25307 IpLen:20 DgmLen:198
+Len: 170
+
+[**] [1:1917:6] SCAN UPnP service discover attempt [**]
+[Classification: Detection of a Network Scan] [Priority: 3] 
+01/30-03:12:25.975153 172.22.224.1:51899 -> 239.255.255.250:1900
+UDP TTL:1 TOS:0x0 ID:25308 IpLen:20 DgmLen:198
+Len: 170
+
+[**] [1:1917:6] SCAN UPnP service discover attempt [**]
+[Classification: Detection of a Network Scan] [Priority: 3] 
+01/30-03:12:26.987712 172.22.224.1:51899 -> 239.255.255.250:1900
+UDP TTL:1 TOS:0x0 ID:25309 IpLen:20 DgmLen:198
+Len: 170
+
+[**] [1:1917:6] SCAN UPnP service discover attempt [**]
+[Classification: Detection of a Network Scan] [Priority: 3] 
+01/30-03:14:24.086918 172.22.224.1:51901 -> 239.255.255.250:1900
+UDP TTL:1 TOS:0x0 ID:25310 IpLen:20 DgmLen:198
+Len: 170
+
+[**] [1:1917:6] SCAN UPnP service discover attempt [**]
+[Classification: Detection of a Network Scan] [Priority: 3] 
+01/30-03:14:25.094936 172.22.224.1:51901 -> 239.255.255.250:1900
+UDP TTL:1 TOS:0x0 ID:25311 IpLen:20 DgmLen:198
+Len: 170
+
+[**] [1:1917:6] SCAN UPnP service discover attempt [**]
+[Classification: Detection of a Network Scan] [Priority: 3] 
+01/30-03:14:26.108063 172.22.224.1:51901 -> 239.255.255.250:1900
+UDP TTL:1 TOS:0x0 ID:25312 IpLen:20 DgmLen:198
+Len: 170
+
+[**] [1:1917:6] SCAN UPnP service discover attempt [**]
+[Classification: Detection of a Network Scan] [Priority: 3] 
+01/30-03:14:27.117526 172.22.224.1:51901 -> 239.255.255.250:1900
+UDP TTL:1 TOS:0x0 ID:25313 IpLen:20 DgmLen:198
+Len: 170
+
